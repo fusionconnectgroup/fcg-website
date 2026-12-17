@@ -1,0 +1,66 @@
+[
+ {
+  "t": "Getting Started 0/5",
+  "h": "/open-platform/glink/getting-started"
+ },
+ {
+  "t": "Home",
+  "h": "/home"
+ },
+ {
+  "t": "App Management",
+  "h": "/open-platform/app-management"
+ },
+ {
+  "t": "Sandbox Environment",
+  "h": "/open-platform/sandbox"
+ },
+ {
+  "t": "Request Trace",
+  "h": "/open-platform/trace"
+ },
+ {
+  "t": "Console",
+  "h": "/open-platform"
+ },
+ {
+  "t": "Coverage Map",
+  "h": "/open-platform/coverage"
+ },
+ {
+  "t": "Hotel Mapping",
+  "h": "/open-platform/hotel-mapping"
+ },
+ {
+  "t": "Hotel Orders",
+  "h": "/open-platform/hotel-orders"
+ },
+ {
+  "t": "Flight Orders",
+  "h": "/open-platform/flight-orders"
+ },
+ {
+  "t": "Build My TMC",
+  "h": "/open-platform/tmc-builder"
+ },
+ {
+  "t": "API Docs",
+  "h": "/home/api-docs/detail/hotel"
+ },
+ {
+  "t": "SDK",
+  "h": "/open-platform/sdk-assistant"
+ },
+ {
+  "t": "Skills",
+  "h": "/open-platform/skills"
+ },
+ {
+  "t": "AI Assistant",
+  "h": "/open-platform/ai-assistant"
+ },
+ {
+  "t": "My Tickets",
+  "h": "/open-platform/tickets"
+ }
+]

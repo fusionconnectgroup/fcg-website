@@ -1062,3 +1062,9 @@ a corroborating witness.
 **Reusable rule.** For "which file is live", compare bytes and follow the live page's own link graph —
 never filenames, mtimes, or HTTP status codes. For "match this design", the target's own stylesheet
 outranks any extraction tool, and the tool's job is screenshots and measurement.
+
+## 2026-11-02 — Repo moved to fusionconnectgroup org
+- Transferred `cwong-acmy/fcg-website` → `fusionconnectgroup/fcg-website` (new free org, Crystal admin). Repo ID 1234421618 unchanged; GitHub redirects old URL.
+- `zack-lu` raised from write to **Admin** so he can add the Jenkins push webhook himself.
+- Local `origin` repointed (shared by all worktrees). project-accounts / CANONICAL-PROJECTS / PROJECT_STATUS / PROJECT_REMOTE_MAP / project-map updated.
+- Vercel GitHub app installed on org; both projects re-linked to `fusionconnectgroup/fcg-website` (prod branches main / portal-redesign-direction-b, ODP root unchanged). Git preview deploys READY 2026-11-02T08:50Z: `dpl_6RN9fQ3UaBS8Bei9uEMruNFS4YYV` (main 6999dd1), `dpl_91grWAn3VHpfh5sAPtB8Ldgr3rvc` (0bb54f9). Production not redeployed.
